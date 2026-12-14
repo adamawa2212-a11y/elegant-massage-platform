@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 48" role="img" aria-label="Elegant Massage">
+  <circle cx="24" cy="24" r="17" fill="none" stroke="#D49885" stroke-width="1.5"/>
+  <path d="M24 11c-6 5-9 9-9 14a9 9 0 0 0 18 0c0-5-3-9-9-14Z" fill="none" stroke="#D49885" stroke-width="1.5"/>
+  <circle cx="24" cy="25" r="3" fill="#D49885"/>
+  <text x="52" y="30" font-family="Cormorant Garamond, Georgia, serif" font-size="25" fill="#F9F7F5">Elegant Massage</text>
+</svg>

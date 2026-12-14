@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0D1B2A"/>
+  <circle cx="600" cy="250" r="70" fill="none" stroke="#D49885" stroke-width="3"/>
+  <path d="M600 175c-24 20-37 38-37 60a37 37 0 0 0 74 0c0-22-13-40-37-60Z" fill="none" stroke="#D49885" stroke-width="3"/>
+  <circle cx="600" cy="245" r="12" fill="#D49885"/>
+  <text x="600" y="395" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="68" fill="#F9F7F5">Elegant Massage</text>
+  <text x="600" y="455" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="24" fill="#D49885">Premium home massage, delivered with care</text>
+</svg>
