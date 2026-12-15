@@ -9,8 +9,11 @@ export const metadata: Metadata = {
     default: `${brand.name} — ${brand.tagline}`,
     template: `%s | ${brand.name}`,
   },
-  description: brand.tagline,
+  description: `${brand.name} connects you with verified independent massage therapists for home visits in ${brand.city}. Browse services, compare profiles and book online.`,
   applicationName: brand.name,
+  keywords: ['massage booking', 'home massage', 'verified therapists', 'book therapist online', brand.city.toLowerCase()],
+  robots: { index: true, follow: true },
+  category: 'services',
   icons: { icon: brand.favicon, shortcut: brand.favicon },
   openGraph: {
     title: brand.name,
@@ -30,7 +33,12 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="id">
-      <body><AuthProvider>{children}</AuthProvider></body>
+      <body>
+        <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-button focus:bg-rose focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-sapphire">
+          Skip to content
+        </a>
+        <AuthProvider>{children}</AuthProvider>
+      </body>
     </html>
   );
 }

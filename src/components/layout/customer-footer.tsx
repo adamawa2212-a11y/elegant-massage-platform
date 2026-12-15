@@ -19,10 +19,13 @@ export function CustomerFooter() {
           </ul>
         </div>
         <div>
-          <h3 className="text-xs font-semibold uppercase tracking-widest text-rose">Contact</h3>
-          <p className="mt-4 text-sm text-white/65">{brand.supportEmail}</p>
+          <h3 className="text-xs font-semibold uppercase tracking-widest text-rose">Service area</h3>
+          <p className="mt-4 text-sm text-white/65">
+            Home visits across {brand.city} and nearby areas. Add your address at checkout to confirm coverage.
+          </p>
+          <p className="mt-4 text-xs font-semibold uppercase tracking-widest text-rose">Contact</p>
+          <p className="mt-2 text-sm text-white/65">{brand.supportEmail}</p>
           <p className="tabular text-sm text-white/65">{brand.supportPhone}</p>
-          <p className="mt-2 text-sm text-white/65">Serving {brand.city} and surroundings</p>
         </div>
       </div>
       <div className="border-t border-white/10 px-4 py-6 text-center text-xs text-white/45">

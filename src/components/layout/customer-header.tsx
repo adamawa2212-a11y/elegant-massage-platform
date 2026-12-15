@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { Menu, X } from 'lucide-react';
+import { brand } from '@/config/brand';
 import { BrandMark } from '@/components/brand/brand-mark';
 import { ButtonLink } from '@/components/ui/button';
 
@@ -17,6 +18,12 @@ export function CustomerHeader() {
 
   return (
     <header className="sticky top-0 z-40 bg-sapphire text-white shadow-elevated">
+      <div className="border-b border-white/10 bg-slate/40">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-1.5 text-[11px] text-white/65 sm:px-6 lg:px-8">
+          <span>Online home massage · {brand.city}</span>
+          <span className="hidden sm:inline">Verified therapists · Book 24/7</span>
+        </div>
+      </div>
       <div className="mx-auto flex min-h-16 max-w-7xl items-center justify-between gap-6 px-4 py-3 sm:px-6 lg:px-8">
         <Link href="/" aria-label="Home"><BrandMark tone="light" /></Link>
 
