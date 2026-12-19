@@ -6,7 +6,7 @@ out/
 .env.*.local
 coverage/
 dist/
-data/
+/data/
 *.log
 .DS_Store
 *.tsbuildinfo
